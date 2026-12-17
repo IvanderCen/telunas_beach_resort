@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Telunas Beach Resort</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="home">
+    <header class="nav" id="site-nav"></header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-bg">
+          <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-hidden="true"
+          >
+            <source src="assets/hero-video.mp4" type="video/mp4" />
+            Browser Anda tidak mendukung pemutaran video.
+          </video>
+        </div>
+        <div class="hero-inner">
+          <p class="eyebrow light">BEACH RESORT NEAR SINGAPORE</p>
+          <h1>Simple moments,<br />together</h1>
+          <p class="hero-sub">
+            Bungalow di atas air, pantai berpasir lembut,<br />hanya sekitar 2,5
+            jam dari Singapore
+          </p>
+          <a class="btn btn-light btn-sm" href="bungalows.html">Explore</a>
+        </div>
+      </section>
+
+      <form class="wrap avail" onsubmit="return false;">
+        <label>
+          <span class="lbl">Check-in</span>
+          <input type="date" id="hbDate" />
+        </label>
+        <label>
+          <span class="lbl">Malam</span>
+          <select id="hbNights">
+            <option value="2">Min. 2 malam</option>
+            <option value="3">3 malam</option>
+            <option value="4">4 malam</option>
+            <option value="5">5 malam</option>
+          </select>
+        </label>
+        <label>
+          <span class="lbl">Tamu</span>
+          <select id="hbGuests">
+            <option value="2">2 dewasa</option>
+            <option value="3">3 dewasa</option>
+            <option value="4">4 dewasa</option>
+            <option value="5">5 tamu</option>
+          </select>
+        </label>
+        <button class="btn btn-dark" type="button" id="hbBtn">
+          Cek ketersediaan
+        </button>
+      </form>
+
+      <section class="wrap sec intro">
+        <div>
+          <p class="eyebrow">BEACH RESORT NEAR SINGAPORE</p>
+          <h2>A Soft-Sand Island Stay, Close to Singapore</h2>
+          <p class="muted">
+            Telunas Beach Resort berada di Pulau Telunas, sekitar 50 km di
+            selatan Singapore. Sekumpulan bungalow di atas air.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-dark btn-sm" href="bungalows.html"
+              >Explore the rooms</a
+            >
+            <a class="btn btn-outline btn-sm" href="#getting-here"
+              >Plan the journey</a
+            >
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="lbl">Location</span>
+            <strong>50 km south of Singapore</strong>
+          </div>
+          <div class="stat">
+            <span class="lbl">Stay</span>
+            <strong>18 overwater bungalows</strong>
+          </div>
+          <div class="stat">
+            <span class="lbl">Room choices</span>
+            <strong>Four room types</strong>
+          </div>
+          <div class="stat">
+            <span class="lbl">Journey</span>
+            <strong>Around 2.5 hours via Batam</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap sec">
+        <h2 class="sec-title">Overwater Bungalows</h2>
+        <div class="grid-3">
+          <a class="card" href="bungalows.html">
+            <div class="img img-room-1 card-img"></div>
+            <div class="card-body">
+              <h3>Overwater Room</h3>
+              <p>From USD 71 (IDR 1.000.000) / malam, 2 dewasa</p>
+              <p class="strong">Up to 5 guests</p>
+            </div>
+          </a>
+          <a class="card" href="bungalows.html">
+            <div class="img img-room-2 card-img"></div>
+            <div class="card-body">
+              <h3>Overwater Bungalow</h3>
+              <p>From USD 122 (IDR 2.250.000) / malam, 2 dewasa</p>
+              <p class="strong">Up to 5 guests</p>
+            </div>
+          </a>
+          <a class="card" href="bungalows.html">
+            <div class="img img-room-3 card-img"></div>
+            <div class="card-body">
+              <h3>3-Bedroom Bungalow</h3>
+              <p>From USD 287 (IDR 5.350.000) / malam, 2 dewasa</p>
+              <p class="strong">Up to 12 guests</p>
+            </div>
+          </a>
+        </div>
+        <p class="note">
+          Harga belum termasuk pajak pemerintah 10% dan service 9%. Minimal
+          menginap 2 malam.
+        </p>
+      </section>
+
+      <section class="wrap sec">
+        <div class="banner">
+          <div class="banner-text">
+            <p class="eyebrow light">DINING</p>
+            <h2>Family-style di aula<br />makan atas air</h2>
+            <p>
+              Perpaduan hidangan western dan Asia, seafood segar, opsi vegan dan
+              pilihan lokal, dan menu Indonesia favorit.
+            </p>
+            <a class="btn btn-light btn-sm" href="dining.html">View Dining</a>
+          </div>
+          <div class="img img-dining banner-img"></div>
+        </div>
+      </section>
+
+      <section class="wrap sec">
+        <div class="sec-head">
+          <h2 class="sec-title">Activities</h2>
+          <a class="link" href="activities.html">View All Activities</a>
+        </div>
+        <p class="small sec-sub">
+          Aktivitas tersedia harian sesuai kemauan dalam paket menginap.
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="img img-act-1 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">Creative</span>
+              <h3>Pottery</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-2 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">Adventure</span>
+              <h3>Shrimping</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-3 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">Adventure</span>
+              <h3>Deck Jumping</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-4 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">On the Water</span>
+              <h3>Sea Kayaking</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-5 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">Culture</span>
+              <h3>Village Tour</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-6 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">On the Island</span>
+              <h3>Waterfall Hike</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap sec getting" id="getting-here">
+        <div class="img img-boat getting-img"></div>
+        <div>
+          <p class="eyebrow">GETTING HERE</p>
+          <h2>Two Boat Rides<br />From Singapore</h2>
+          <ul>
+            <li>Ferry dari HarbourFront, Singapore ke Sekupang, Batam</li>
+            <li>Tim kami menjemput di pelabuhan</li>
+            <li>Perahu singkat menuju resort, total sekitar 2,5 jam</li>
+          </ul>
+          <a class="btn btn-dark btn-sm" href="booking.html">Plan Your Visit</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="site-footer"></footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/home.js"></script>
+  </body>
+</html>

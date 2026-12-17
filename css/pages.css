@@ -1,0 +1,438 @@
+/*
+   STYLING SPESIFIK TIAP HALAMAN
+*/
+
+/* ---------- HOME: Hero + Bar Ketersediaan ---------- */
+.hero {
+  position: relative;
+  min-height: 520px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 90px 24px 130px;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--hero-overlay);
+  pointer-events: none;
+}
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 620px;
+}
+.hero h1 {
+  font-size: clamp(34px, 5vw, 52px);
+  margin-bottom: 16px;
+}
+.hero-sub {
+  font-size: 14px;
+  opacity: 0.92;
+  margin-bottom: 22px;
+}
+.avail {
+  position: relative;
+  z-index: 5;
+  margin-top: -44px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+  box-shadow: 0 8px 24px rgba(15, 58, 66, 0.12);
+}
+.avail label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.avail input,
+.avail select {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: 500 14px var(--sans);
+  color: var(--ink);
+  width: 100%;
+}
+
+/* ---------- HOME: Intro ---------- */
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+  padding-top: 48px;
+}
+.intro h2 {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+.intro .muted {
+  max-width: 380px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: 1fr;
+  gap: 12px;
+}
+.stat {
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.stat strong {
+  font-family: var(--serif);
+  font-size: 15px;
+}
+
+/* ---------- HOME: Getting Here ---------- */
+.getting {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  align-items: center;
+  padding-bottom: 56px;
+}
+.getting-img {
+  min-height: 260px;
+  height: 100%;
+  border-radius: var(--radius);
+}
+.getting h2 {
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+.getting ul {
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.getting li {
+  padding-left: 14px;
+  position: relative;
+  margin-bottom: 4px;
+}
+.getting li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+}
+
+/* ---------- BANNER DINING (Home & Dining) ---------- */
+.banner {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  background: var(--ink);
+  border-radius: 14px;
+  overflow: hidden;
+  min-height: 260px;
+  color: #fff;
+}
+.banner-text {
+  padding: 36px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  justify-content: center;
+}
+.banner h2 {
+  font-size: 28px;
+}
+.banner p:not(.eyebrow) {
+  font-size: 13px;
+  opacity: 0.88;
+  max-width: 380px;
+}
+.culinary {
+  margin-top: 44px;
+}
+
+/* ---------- ACTIVITIES ---------- */
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  margin-top: var(--gap);
+}
+#actGrid[hidden] + .features {
+  margin-top: 0;
+}
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 280px;
+  border-radius: 14px;
+  color: #fff;
+  background: linear-gradient(135deg, #0f4a55, #1c8fa8);
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.feature .img {
+  transition: transform 0.5s ease;
+}
+.feature:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(15, 58, 66, 0.18);
+}
+.feature:hover .img {
+  transform: scale(1.05);
+}
+.feature-text {
+  padding: 36px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 12px;
+}
+.feature-text h2 {
+  font-size: 28px;
+}
+.feature-text p:not(.eyebrow) {
+  font-size: 13px;
+  opacity: 0.9;
+  max-width: 400px;
+}
+
+body[data-page="dining"] main .wrap:last-child,
+body[data-page="activities"] main .wrap:last-child {
+  padding-bottom: 56px;
+}
+
+/* ---------- BUNGALOWS ---------- */
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+.row {
+  display: grid;
+  grid-template-columns: 37% 1fr;
+  background: #fff;
+  border-radius: var(--radius);
+  min-height: 180px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.row .img {
+  transition: transform 0.5s ease;
+}
+.row:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(15, 58, 66, 0.18);
+}
+.row:hover .img {
+  transform: scale(1.05);
+}
+.row-body {
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+.row-body h3 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+.row-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+}
+.from {
+  font-size: 10px;
+  color: var(--muted);
+}
+.price {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 17px;
+}
+.infobox {
+  background: var(--sand);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 20px 0 48px;
+  font-size: 12px;
+}
+.infobox p {
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* ---------- BOOKING ---------- */
+.book-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 24px;
+  align-items: start;
+  padding-bottom: 64px;
+}
+.formcard {
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px;
+  border: 1px solid var(--line);
+}
+.lbl-d {
+  font-size: 11px;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 6px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 20px;
+  margin: 20px 0 22px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+}
+.field.full {
+  grid-column: 1 / -1;
+}
+.field input {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 9px 12px;
+  font: 13px var(--sans);
+  color: var(--ink);
+  background: #fff;
+  outline: 0;
+}
+.field input:focus {
+  border-color: var(--teal);
+}
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 4px;
+}
+.stepper button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--ink);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+}
+.stepper button:hover {
+  background: var(--ink);
+  color: #fff;
+}
+.stepper b {
+  min-width: 16px;
+  text-align: center;
+  font-weight: 600;
+}
+.err {
+  color: #b3261e;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+.summary {
+  background: var(--ink);
+  color: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  position: sticky;
+  top: 80px;
+}
+.summary h3 {
+  font-size: 22px;
+  margin: 4px 0 18px;
+}
+.srow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 6px 0;
+}
+.summary hr {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  margin: 10px 0;
+}
+.srow.total {
+  font-weight: 600;
+  font-size: 14px;
+}
+.summary .tiny {
+  opacity: 0.7;
+  margin-top: 14px;
+}
+
+/* ---------- SUCCESS ---------- */
+.success {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.successcard {
+  background: #fff;
+  border-radius: 14px;
+  padding: 36px 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 8px 24px rgba(15, 58, 66, 0.1);
+  max-width: 380px;
+}
+.check {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--teal-light);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+.successcard h3 {
+  font-size: 20px;
+}
+.successcard .btn {
+  margin-top: 10px;
+}

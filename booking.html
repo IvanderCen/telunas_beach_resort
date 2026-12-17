@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book Your Stay — Telunas Beach Resort</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="booking">
+    <header class="nav" id="site-nav"></header>
+
+    <main>
+      <div class="wrap pghead">
+        <h1>Book Your Stay</h1>
+        <p class="small">
+          Tentukan pilihan bungalow dan lengkapi detail menginap Anda untuk
+          memulai pengalaman liburan yang tak terlupakan di Telunas Beach
+          Resort.
+        </p>
+      </div>
+
+      <div class="wrap book-grid">
+        <form class="formcard" id="bookForm" novalidate>
+          <span class="lbl-d">Tipe kamar</span>
+          <div class="pills" id="roomPills">
+            <button
+              type="button"
+              class="pill on"
+              data-name="Overwater Room"
+              data-usd="71"
+              data-max="5"
+            >
+              Overwater Room
+            </button>
+            <button
+              type="button"
+              class="pill"
+              data-name="Overwater Bungalow"
+              data-usd="122"
+              data-max="5"
+            >
+              Overwater Bungalow
+            </button>
+            <button
+              type="button"
+              class="pill"
+              data-name="3-Bedroom Bungalow"
+              data-usd="287"
+              data-max="12"
+            >
+              3-Bedroom Bungalow
+            </button>
+          </div>
+
+          <div class="fields">
+            <label class="field">
+              <span class="lbl-d">Tanggal check-in</span>
+              <input type="date" id="bDate" required />
+            </label>
+            <label class="field">
+              <span class="lbl-d">Nama lengkap</span>
+              <input
+                type="text"
+                id="bName"
+                placeholder="Masukkan nama"
+                required
+              />
+            </label>
+            <div class="field">
+              <span class="lbl-d">Jumlah malam (min. 2)</span>
+              <div class="stepper">
+                <button type="button" data-step="nights" data-d="-1">−</button>
+                <b id="bNights">2</b>
+                <button type="button" data-step="nights" data-d="1">+</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="lbl-d" id="guestLbl">Jumlah tamu (maks. 5)</span>
+              <div class="stepper">
+                <button type="button" data-step="guests" data-d="-1">−</button>
+                <b id="bGuests">2</b>
+                <button type="button" data-step="guests" data-d="1">+</button>
+              </div>
+            </div>
+            <label class="field full">
+              <span class="lbl-d">Email</span>
+              <input
+                type="email"
+                id="bEmail"
+                placeholder="nama@email.com"
+                required
+              />
+            </label>
+          </div>
+
+          <p class="err" id="bErr" hidden></p>
+          <button class="btn btn-dark btn-sm" type="submit">
+            Kirim permintaan
+          </button>
+        </form>
+
+        <aside class="summary">
+          <p class="small light">Ringkasan Pemesanan</p>
+          <h3 id="sRoom">Overwater Room</h3>
+          <div class="srow">
+            <span id="sBase"></span><span id="sBaseV"></span>
+          </div>
+          <div class="srow">
+            <span id="sTaxL"></span><span id="sTax"></span>
+          </div>
+          <div class="srow">
+            <span id="sSvcL"></span><span id="sSvc"></span>
+          </div>
+          <hr />
+          <div class="srow total">
+            <span>Total</span><span id="sTotal"></span>
+          </div>
+          <p class="tiny">
+            Harga final dikonfirmasi tim kami setelah permintaan diterima.
+          </p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer" id="site-footer"></footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/booking.js"></script>
+  </body>
+</html>

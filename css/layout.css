@@ -1,0 +1,117 @@
+/*
+   NAVBAR, JUDUL SECTION, HEADER HALAMAN & FOOTER
+*/
+
+/* Navbar */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px max(24px, calc((100% - var(--max)) / 2));
+  background: var(--cream);
+}
+.logo {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 16px;
+}
+.nav nav {
+  display: flex;
+  gap: 28px;
+  font-size: 13px;
+  margin-left: auto;
+}
+.nav nav a:hover,
+.nav nav a.on {
+  color: var(--teal);
+}
+
+/* Judul section */
+.sec-title {
+  font-size: 26px;
+  margin-bottom: 16px;
+}
+.sec-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.sec-sub {
+  color: var(--muted);
+  margin: -8px 0 16px;
+}
+.link {
+  font-size: 13px;
+  font-weight: 500;
+  border-bottom: 1px solid currentColor;
+}
+.note {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* Header halaman dalam */
+.pghead {
+  padding-block: 28px 20px;
+}
+.crumb {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.crumb a:hover {
+  color: var(--teal);
+}
+.pghead h1 {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+/* Footer */
+.footer {
+  background: var(--ink);
+  color: #fff;
+  padding: 44px max(24px, calc((100% - var(--max)) / 2));
+}
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 32px;
+  font-size: 13px;
+}
+.foot-logo {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+.footer h5 {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.footer a {
+  display: block;
+  opacity: 0.8;
+  margin-bottom: 6px;
+}
+.footer a:hover {
+  opacity: 1;
+}
+.news {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  max-width: 300px;
+}
+.news input {
+  flex: 1;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+  padding: 7px 10px;
+  color: #fff;
+  font: 13px var(--sans);
+}

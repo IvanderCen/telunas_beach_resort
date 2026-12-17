@@ -1,0 +1,166 @@
+:root {
+  --img-hero: url("assets/hero-video.mp4");
+  --img-room-1: url("https://cdn.sanity.io/images/ijrndz8o/production/735baf8b630e0b74d4158047ddda4328fd6e4e13-3003x2000.jpg?w=1200&q=82&auto=format");
+  --img-room-2: url("https://cdn.sanity.io/images/ijrndz8o/production/7a4b8504276ea807513cba964816af2c18002360-3000x2000.jpg?w=1200&q=82&auto=format");
+  --img-room-3: url("https://cdn.sanity.io/images/ijrndz8o/production/6fe88cbb43d44833c46b9d5dc269a32825291510-1920x1013.jpg?w=1200&q=82&auto=format");
+  --img-dining: url("https://cdn.sanity.io/images/ijrndz8o/production/aaae267ab299fce43e6f8adcb5d2e34ddff27042-2000x1333.webp?w=1800&q=82&auto=format");
+  --img-act-1: url("https://telunasresorts.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fijrndz8o%2Fproduction%2F5674f2a1f2f05553b9e78448f62a6f1280dc5c71-1920x1013.jpg%3Fw%3D1200%26q%3D82%26auto%3Dformat&w=1080&q=75");
+  --img-act-2: url("https://telunasresorts.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fijrndz8o%2Fproduction%2F60fe5b51412019b0497d783640aef390ee9c0e1d-1920x1080.jpg%3Fw%3D1200%26q%3D82%26auto%3Dformat&w=1080&q=75");
+  --img-act-3: url("https://telunasresorts.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fijrndz8o%2Fproduction%2F0fa5b7c90e30ef26b200532de51db1de0463c22e-1920x1080.jpg%3Fw%3D1200%26q%3D82%26auto%3Dformat&w=1080&q=75");
+  --img-act-4: url("https://telunasresorts.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fijrndz8o%2Fproduction%2F22b61699784f6e41d36a0531e153df9d7e21b6a2-2400x1600.webp%3Fw%3D1200%26q%3D82%26auto%3Dformat&w=1080&q=75");
+  --img-act-5: url("https://telunasresorts.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fijrndz8o%2Fproduction%2Fdfad8c94dceb540e0dc51153511ddecb029b3643-2400x1600.webp%3Fw%3D1200%26q%3D82%26auto%3Dformat&w=1080&q=75");
+  --img-act-6: url("https://telunasresorts.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fijrndz8o%2Fproduction%2F14bc387ba8f75d7b06783afd7b00d6601295e860-2400x1600.webp%3Fw%3D1200%26q%3D82%26auto%3Dformat&w=1080&q=75");
+  --img-boat: url("https://telunasresorts.com/_next/image/?url=%2Fimages%2Fgetting-here-map.webp&w=1080&q=75&dpl=dpl_36U9yPSb8RPBiq7rFCsMbBV8gAq2");
+  --img-western: url("https://media-cdn.tripadvisor.com/media/photo-s/2b/83/0e/d3/yitery-serve-asian-food.jpg");
+  --img-seafood: url("https://telunasresorts.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fijrndz8o%2Fproduction%2Fe64380e5ff66346170db611bd43dd8d0247c6692-1800x1200.webp%3Fw%3D1200%26q%3D82%26auto%3Dformat&w=1080&q=75");
+  --img-indo: url("https://telunasresorts.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fijrndz8o%2Fproduction%2F81b0485d83e51c3e8aa0ced1b42eeb24431f7ac8-3000x2000.jpg%3Fw%3D1800%26q%3D82%26auto%3Dformat&w=1920&q=90");
+  --hero-overlay: rgba(15, 58, 66, 0.38);
+}
+
+/* Pemasangan gambar ke elemen */
+.img {
+  background:
+    var(--src, none) center/cover no-repeat,
+    var(--ph);
+  position: relative;
+  --ph: linear-gradient(180deg, #7ab3bb, #2b7480);
+}
+.img-hero {
+  --src: var(--img-hero);
+}
+.img-room-1 {
+  --src: var(--img-room-1);
+}
+.img-room-2 {
+  --src: var(--img-room-2);
+}
+.img-room-3 {
+  --src: var(--img-room-3);
+}
+.img-act-1 {
+  --src: var(--img-act-1);
+}
+.img-act-2 {
+  --src: var(--img-act-2);
+}
+.img-act-3 {
+  --src: var(--img-act-3);
+}
+.img-act-4 {
+  --src: var(--img-act-4);
+}
+.img-act-5 {
+  --src: var(--img-act-5);
+}
+.img-act-6 {
+  --src: var(--img-act-6);
+}
+.img-western {
+  --src: var(--img-western);
+}
+.img-seafood {
+  --src: var(--img-seafood);
+}
+.img-indo {
+  --src: var(--img-indo);
+}
+.img-dining {
+  --src: var(--img-dining);
+  --ph: linear-gradient(135deg, #15626f, #27a3bd);
+}
+.img-boat {
+  --src: var(--img-boat);
+  --ph: linear-gradient(135deg, #0f4a55, #8fc0c7);
+}
+.row .img {
+  --ph: linear-gradient(135deg, #1f6772, #6fa9b2);
+}
+.feature .img {
+  --ph: linear-gradient(135deg, #0f3a42, #15626f);
+}
+
+/* =========================================================
+   2) TEMA & RESET DASAR
+   ========================================================= */
+:root {
+  --cream: #f8f4ec;
+  --ink: #0f3a42;
+  --teal: #2b7480;
+  --teal-light: #7ab3bb;
+  --muted: #5f6f72;
+  --line: #e6e0d3;
+  --sand: #efe5d0;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "Inter", system-ui, sans-serif;
+  --max: 1120px;
+  --gap: 16px;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+[hidden] {
+  display: none !important;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--sans);
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.55;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--serif);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+/* Utility umum */
+.wrap {
+  width: min(var(--max), calc(100% - 48px));
+  margin-inline: auto;
+}
+.sec {
+  padding-block: 28px;
+}
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--teal);
+  margin-bottom: 10px;
+}
+.eyebrow.light {
+  color: rgba(255, 255, 255, 0.85);
+}
+.muted {
+  color: var(--muted);
+}
+.small {
+  font-size: 13px;
+}
+.tiny {
+  font-size: 11px;
+}
+.light {
+  opacity: 0.85;
+}
+.lbl {
+  font-size: 10px;
+  color: var(--teal);
+}

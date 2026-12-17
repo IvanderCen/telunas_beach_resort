@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Activities — Telunas Beach Resort</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="activities">
+    <header class="nav" id="site-nav"></header>
+
+    <main>
+      <div class="wrap pghead">
+        <p class="crumb"><a href="index.html">Home</a> / Activities</p>
+        <h1>Activities</h1>
+        <p class="small">
+          Dari shrimping dan deck jumping sampai village tour dan waterfall
+          hike.<br />Aktivitas bisa dikombinasikan sesuai minat Anda.
+        </p>
+        <div class="pills" id="actFilters">
+          <button class="pill on" data-filter="all">Semua</button>
+          <button class="pill" data-filter="Creative">Creative</button>
+          <button class="pill" data-filter="Adventure">Adventure</button>
+          <button class="pill" data-filter="On the Water">On the Water</button>
+          <button class="pill" data-filter="Culture">Culture</button>
+          <button class="pill" data-filter="On the Island">
+            On the Island
+          </button>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <!-- Mode "Semua": grid kartu -->
+        <div class="grid-3" id="actGrid">
+          <article class="card">
+            <div class="img img-act-1 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">Creative</span>
+              <h3>Pottery</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-2 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">Adventure</span>
+              <h3>Shrimping</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-3 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">Adventure</span>
+              <h3>Deck Jumping</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-4 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">On the Water</span>
+              <h3>Sea Kayaking</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-5 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">Culture</span>
+              <h3>Village Tour</h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="img img-act-6 card-img sm"></div>
+            <div class="card-body">
+              <span class="tag">On the Island</span>
+              <h3>Waterfall Hike</h3>
+            </div>
+          </article>
+        </div>
+
+        <!-- Banner besar: default hanya Pottery Studio; per kategori tampil sesuai pilihan -->
+        <div class="features" id="actFeatures">
+          <article class="feature" data-cat="Creative" data-default>
+            <div class="img img-act-1"></div>
+            <div class="feature-text">
+              <p class="eyebrow light">CREATIVE</p>
+              <h2>Pottery Studio</h2>
+              <p>
+                Karya tanah liat dengan sentuhan lokal: wheel throwing, hand
+                building, dan finishing dibimbing instruktur. Setiap sesi
+                menghasilkan karya yang bisa dibawa pulang.
+              </p>
+              <a class="btn btn-light btn-sm" href="booking.html"
+                >Book Your Stay</a
+              >
+            </div>
+          </article>
+          <article class="feature" data-cat="Adventure">
+            <div class="img img-act-2"></div>
+            <div class="feature-text">
+              <p class="eyebrow light">ADVENTURE</p>
+              <h2>Shrimping</h2>
+              <p>
+                Memancing udang di perairan tenang sekitar resort saat sore
+                hari. Peralatan disediakan, hasil tangkapan bisa dimasak di aula
+                makan.
+              </p>
+              <a class="btn btn-light btn-sm" href="booking.html"
+                >Book Your Stay</a
+              >
+            </div>
+          </article>
+          <article class="feature" data-cat="Adventure">
+            <div class="img img-act-3"></div>
+            <div class="feature-text">
+              <p class="eyebrow light">ADVENTURE</p>
+              <h2>Deck Jumping</h2>
+              <p>
+                Lompat dari dek bungalow ke laut jernih bersama keluarga dan
+                teman, didampingi staf dengan perlengkapan keselamatan.
+              </p>
+              <a class="btn btn-light btn-sm" href="booking.html"
+                >Book Your Stay</a
+              >
+            </div>
+          </article>
+          <article class="feature" data-cat="On the Water">
+            <div class="img img-act-4"></div>
+            <div class="feature-text">
+              <p class="eyebrow light">ON THE WATER</p>
+              <h2>Sea Kayaking</h2>
+              <p>
+                Dayung santai menyusuri pantai dan perairan sekitar pulau, cocok
+                untuk pemula maupun keluarga.
+              </p>
+              <a class="btn btn-light btn-sm" href="booking.html"
+                >Book Your Stay</a
+              >
+            </div>
+          </article>
+          <article class="feature" data-cat="Culture">
+            <div class="img img-act-5"></div>
+            <div class="feature-text">
+              <p class="eyebrow light">CULTURE</p>
+              <h2>Village Tour</h2>
+              <p>
+                Kunjungi desa nelayan terdekat, kenali kehidupan sehari-hari dan
+                budaya lokal bersama pemandu.
+              </p>
+              <a class="btn btn-light btn-sm" href="booking.html"
+                >Book Your Stay</a
+              >
+            </div>
+          </article>
+          <article class="feature" data-cat="On the Island">
+            <div class="img img-act-6"></div>
+            <div class="feature-text">
+              <p class="eyebrow light">ON THE ISLAND</p>
+              <h2>Waterfall Hike</h2>
+              <p>
+                Trekking singkat menembus hutan pulau menuju air terjun, dengan
+                kolam alami untuk beristirahat.
+              </p>
+              <a class="btn btn-light btn-sm" href="booking.html"
+                >Book Your Stay</a
+              >
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer" id="site-footer"></footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/filter.js"></script>
+    <script src="js/activities.js"></script>
+  </body>
+</html>

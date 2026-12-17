@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Overwater Bungalows — Telunas Beach Resort</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="bungalows">
+    <header class="nav" id="site-nav"></header>
+
+    <main>
+      <div class="wrap pghead">
+        <p class="crumb"><a href="index.html">Home</a> / Overwater Bungalows</p>
+        <h1>Overwater Bungalows</h1>
+        <p class="small">
+          18 bungalow di atas air, terinspirasi rumah Melayu asli. Pilih
+          kenyamanan jumlah tamu.
+        </p>
+        <div class="pills" id="roomFilters">
+          <button class="pill on" data-filter="all">Semua</button>
+          <button class="pill" data-filter="5">Hingga 5 tamu</button>
+          <button class="pill" data-filter="12">Hingga 12 tamu</button>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="rows" id="roomRows">
+          <article class="row" data-max="5">
+            <div class="img img-room-1 row-img"></div>
+            <div class="row-body">
+              <div>
+                <h3>Overwater Room</h3>
+                <p class="small">
+                  <b>Harga dasar untuk 2 dewasa - hingga 5 tamu</b>
+                </p>
+              </div>
+              <div class="row-foot">
+                <div>
+                  <p class="from">Mulai dari / malam</p>
+                  <p class="price">USD 71 (IDR 1.000.000)</p>
+                </div>
+                <button class="btn btn-dark btn-sm" data-book="0">
+                  Pesan kamar ini
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="row" data-max="5">
+            <div class="img img-room-2 row-img"></div>
+            <div class="row-body">
+              <div>
+                <h3>Overwater Bungalow</h3>
+                <p class="small">
+                  <b>Harga dasar untuk 2 dewasa - hingga 5 tamu</b>
+                </p>
+              </div>
+              <div class="row-foot">
+                <div>
+                  <p class="from">Mulai dari / malam</p>
+                  <p class="price">USD 122 (IDR 2.250.000)</p>
+                </div>
+                <button class="btn btn-dark btn-sm" data-book="1">
+                  Pesan kamar ini
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="row" data-max="12">
+            <div class="img img-room-3 row-img"></div>
+            <div class="row-body">
+              <div>
+                <h3>3-Bedroom Bungalow</h3>
+                <p class="small">
+                  <b>Harga dasar untuk 2 dewasa - hingga 12 tamu</b>
+                </p>
+              </div>
+              <div class="row-foot">
+                <div>
+                  <p class="from">Mulai dari / malam</p>
+                  <p class="price">USD 287 (IDR 5.350.000)</p>
+                </div>
+                <button class="btn btn-dark btn-sm" data-book="2">
+                  Pesan kamar ini
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="infobox">
+          <strong>Tentang harga ini</strong>
+          <p>
+            Tarif per kamar per bungalow. Harga belum termasuk pajak pemerintah
+            10% dan service 9%. Minimal menginap 2 malam.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer" id="site-footer"></footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/filter.js"></script>
+    <script src="js/bungalows.js"></script>
+  </body>
+</html>
